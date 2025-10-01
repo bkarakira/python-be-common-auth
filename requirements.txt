@@ -1,0 +1,4 @@
+fastapi==0.116.1 # this will install fastapi framework
+pydantic[email]==2.11.7 # this will install pydantic + email validator
+python-jose==3.5.0 # this will install python-jose for jwt
+cryptography==46.0.1 # this will install cryptography for encryption
